@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <radialGradient id="bgGlow600" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#F97316" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#101010" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="colaLiquid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#120404"/>
+      <stop offset="28%" stop-color="#3B0A0A"/>
+      <stop offset="52%" stop-color="#1F0505"/>
+      <stop offset="85%" stop-color="#2D0707"/>
+      <stop offset="100%" stop-color="#0A0202"/>
+    </linearGradient>
+    <linearGradient id="labelRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="32%" stop-color="#DC2626"/>
+      <stop offset="65%" stop-color="#B91C1C"/>
+      <stop offset="100%" stop-color="#450A0A"/>
+    </linearGradient>
+    <radialGradient id="floorShadow600" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="400" fill="#101010"/>
+  <rect width="640" height="400" fill="url(#bgGlow600)"/>
+  <ellipse cx="320" cy="340" rx="88" ry="16" fill="url(#floorShadow600)"/>
+
+  <!-- Garrafa PET 3D -->
+  <path d="M299 72h42v22l26 42v176c0 12-10 20-20 20h-54c-10 0-20-8-20-20V136l26-42V72z" fill="url(#colaLiquid)" stroke="#EF4444" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Tampa vermelha 3D -->
+  <rect x="296" y="54" width="48" height="18" rx="4" fill="#DC2626"/>
+  <rect x="303" y="56" width="8" height="14" rx="2" fill="#FFFFFF" fill-opacity="0.28"/>
+
+  <!-- Rótulo 3D -->
+  <rect x="273" y="170" width="94" height="76" fill="url(#labelRed)"/>
+  <path d="M273 218c26-14 68 12 94-6v12c-26 18-68-8-94 6v-12z" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="320" y="200" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="20">Coca-Cola</text>
+
+  <!-- Reflexo de vidro/PET -->
+  <path d="M286 138l16-32v198h-12V138z" fill="#FFFFFF" fill-opacity="0.14"/>
+  <text x="320" y="286" text-anchor="middle" fill="#FEE2E2" font-family="sans-serif" font-weight="700" font-size="13" letter-spacing="2">600 ML</text>
+</svg>

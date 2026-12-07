@@ -1,0 +1,35 @@
+:root {
+  /* Paleta oficial BRASA BURGER */
+  --bg-primary: #101010;
+  --bg-surface: #1c1c1c;
+  --bg-surface-hover: #252525;
+  --accent: #f97316;
+  --accent-hover: #ea580c;
+  --accent-soft: rgba(249, 115, 22, 0.14);
+  --cream: #f5efe6;
+  --white: #ffffff;
+  --text-muted: #b3aba0;
+  --border-subtle: rgba(245, 239, 230, 0.1);
+  --border-accent: rgba(249, 115, 22, 0.4);
+
+  /* Tipografia */
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Espaçamento e raios */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  --container-max: 1200px;
+  --header-height: 76px;
+
+  /* Sombras */
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 8px 28px rgba(249, 115, 22, 0.25);
+
+  /* Transições */
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
